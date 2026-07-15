@@ -1,0 +1,7 @@
+# Session cookies — sensitive, never commit
+cookies.txt
+.idea
+
+# Build output / dumps
+/avito-parser
+*.out

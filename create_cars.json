@@ -1,0 +1,847 @@
+{
+  "url": "https://www.avito.ru/additem",
+  "category_path": [
+    "Транспорт",
+    "Автомобили",
+    "Новый"
+  ],
+  "extracted_at": "2026-07-12T13:39:08.142924+04:00",
+  "count": 40,
+  "fields": [
+    {
+      "label": "Максимальная скидка",
+      "name": "max_discount",
+      "type": "text",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "Скидка за Trade-in",
+      "name": "tradein_discount",
+      "type": "text",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "Скидка за кредит",
+      "name": "credit_discount",
+      "type": "text",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "Скидка за КАСКО",
+      "name": "insurance_discount",
+      "type": "text",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "Фотографии",
+      "name": "images",
+      "type": "file",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "Цвет",
+      "name": "params[633]",
+      "type": "select",
+      "required": false,
+      "options": [
+        {
+          "value": "7242",
+          "label": "Белый"
+        },
+        {
+          "value": "7252",
+          "label": "Серебряный"
+        },
+        {
+          "value": "7253",
+          "label": "Серый"
+        },
+        {
+          "value": "7256",
+          "label": "Чёрный"
+        },
+        {
+          "value": "7247",
+          "label": "Коричневый"
+        },
+        {
+          "value": "7246",
+          "label": "Золотой"
+        },
+        {
+          "value": "7241",
+          "label": "Бежевый"
+        },
+        {
+          "value": "7248",
+          "label": "Красный"
+        },
+        {
+          "value": "1205391",
+          "label": "Бордовый"
+        },
+        {
+          "value": "7249",
+          "label": "Оранжевый"
+        },
+        {
+          "value": "7244",
+          "label": "Жёлтый"
+        },
+        {
+          "value": "7245",
+          "label": "Зелёный"
+        },
+        {
+          "value": "7243",
+          "label": "Голубой"
+        },
+        {
+          "value": "7254",
+          "label": "Синий"
+        },
+        {
+          "value": "7255",
+          "label": "Фиолетовый"
+        },
+        {
+          "value": "7250",
+          "label": "Пурпурный"
+        },
+        {
+          "value": "7251",
+          "label": "Розовый"
+        }
+      ]
+    },
+    {
+      "label": "Видео с Rutube или VK Видео",
+      "name": "videoUrl",
+      "type": "text",
+      "required": false,
+      "placeholder": "Ссылка на видео",
+      "options": []
+    },
+    {
+      "label": "VIN или номер кузова",
+      "name": "params[836]",
+      "type": "text",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "Машина не стоит на учёте в ГАИ",
+      "name": "params[110907]",
+      "type": "boolean",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "Статус наличия",
+      "name": "params[110971]",
+      "type": "select",
+      "required": false,
+      "options": [
+        {
+          "value": "503202",
+          "label": "В наличии"
+        },
+        {
+          "value": "503203",
+          "label": "В пути"
+        }
+      ]
+    },
+    {
+      "label": "Марка",
+      "name": "params[110000]",
+      "type": "text",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "ПТС",
+      "name": "params[124588]",
+      "type": "select",
+      "required": false,
+      "options": [
+        {
+          "value": "3026803",
+          "label": "Оригинал"
+        },
+        {
+          "value": "3026804",
+          "label": "Дубликат"
+        },
+        {
+          "value": "3026805",
+          "label": "Электронный"
+        },
+        {
+          "value": "3344075",
+          "label": "Не оформлен"
+        }
+      ]
+    },
+    {
+      "label": "Данные о ТО",
+      "name": "params[1168][0][1207][]",
+      "type": "checkbox-group",
+      "required": false,
+      "options": [
+        {
+          "value": "13928",
+          "label": "Есть сервисная книжка"
+        },
+        {
+          "value": "13929",
+          "label": "Обслуживался у дилера"
+        },
+        {
+          "value": "13930",
+          "label": "На гарантии"
+        }
+      ]
+    },
+    {
+      "label": "Усилитель руля",
+      "name": "params[1131][0][1132]",
+      "type": "select",
+      "required": false,
+      "options": [
+        {
+          "value": "13705",
+          "label": "Гидравлический"
+        },
+        {
+          "value": "13707",
+          "label": "Электрический"
+        },
+        {
+          "value": "13706",
+          "label": "Электрогидравлический"
+        }
+      ]
+    },
+    {
+      "label": "Управление климатом",
+      "name": "params[1133][0][1134]",
+      "type": "select",
+      "required": false,
+      "options": [
+        {
+          "value": "13709",
+          "label": "Кондиционер"
+        },
+        {
+          "value": "13710",
+          "label": "Климат-контроль однозонный"
+        },
+        {
+          "value": "13711",
+          "label": "Климат-контроль многозонный"
+        }
+      ]
+    },
+    {
+      "label": "Управление на руле",
+      "name": "params[1133][0][1135][]",
+      "type": "checkbox-group",
+      "required": false,
+      "options": [
+        {
+          "value": "13712",
+          "label": "Управление на руле"
+        },
+        {
+          "value": "13713",
+          "label": "Атермальное остекление"
+        }
+      ]
+    },
+    {
+      "label": "Салон",
+      "name": "params[1136][0][1137]",
+      "type": "select",
+      "required": false,
+      "options": [
+        {
+          "value": "13715",
+          "label": "Кожа"
+        },
+        {
+          "value": "13716",
+          "label": "Ткань"
+        },
+        {
+          "value": "13717",
+          "label": "Велюр"
+        },
+        {
+          "value": "13718",
+          "label": "Комбинированный"
+        }
+      ]
+    },
+    {
+      "label": "Кожаный руль",
+      "name": "params[1136][0][1138][]",
+      "type": "checkbox-group",
+      "required": false,
+      "options": [
+        {
+          "value": "13719",
+          "label": "Кожаный руль"
+        },
+        {
+          "value": "13720",
+          "label": "Люк"
+        }
+      ]
+    },
+    {
+      "label": "Цвет салона",
+      "name": "params[153266][0][153265]",
+      "type": "select",
+      "required": false,
+      "options": [
+        {
+          "value": "3254568",
+          "label": "Светлый"
+        },
+        {
+          "value": "3254569",
+          "label": "Тёмный"
+        },
+        {
+          "value": "3254570",
+          "label": "Цветной"
+        }
+      ]
+    },
+    {
+      "label": "Обогрев",
+      "name": "params[1139][0][1140][]",
+      "type": "checkbox-group",
+      "required": false,
+      "options": [
+        {
+          "value": "13721",
+          "label": "Передних сидений"
+        },
+        {
+          "value": "13722",
+          "label": "Задних сидений"
+        },
+        {
+          "value": "13723",
+          "label": "Зеркал"
+        },
+        {
+          "value": "13724",
+          "label": "Заднего стекла"
+        },
+        {
+          "value": "13725",
+          "label": "Руля"
+        }
+      ]
+    },
+    {
+      "label": "Электростеклоподъемники",
+      "name": "params[1141][0][1142]",
+      "type": "select",
+      "required": false,
+      "options": [
+        {
+          "value": "13727",
+          "label": "Только передние"
+        },
+        {
+          "value": "13728",
+          "label": "Передние и задние"
+        }
+      ]
+    },
+    {
+      "label": "Электропривод",
+      "name": "params[1143][0][1144][]",
+      "type": "checkbox-group",
+      "required": false,
+      "options": [
+        {
+          "value": "13729",
+          "label": "Передних сидений"
+        },
+        {
+          "value": "13730",
+          "label": "Задних сидений"
+        },
+        {
+          "value": "13731",
+          "label": "Зеркал"
+        },
+        {
+          "value": "13732",
+          "label": "Рулевой колонки"
+        },
+        {
+          "value": "13733",
+          "label": "Складывания зеркал"
+        }
+      ]
+    },
+    {
+      "label": "Память настроек",
+      "name": "params[1145][0][1146][]",
+      "type": "checkbox-group",
+      "required": false,
+      "options": [
+        {
+          "value": "13734",
+          "label": "Передних сидений"
+        },
+        {
+          "value": "13735",
+          "label": "Задних сидений"
+        },
+        {
+          "value": "13736",
+          "label": "Зеркал"
+        },
+        {
+          "value": "13737",
+          "label": "Рулевой колонки"
+        }
+      ]
+    },
+    {
+      "label": "Помощь при вождении",
+      "name": "params[1147][0][1148][]",
+      "type": "checkbox-group",
+      "required": false,
+      "options": [
+        {
+          "value": "13738",
+          "label": "Автоматический парковщик"
+        },
+        {
+          "value": "13739",
+          "label": "Датчик дождя"
+        },
+        {
+          "value": "13740",
+          "label": "Датчик света"
+        },
+        {
+          "value": "13741",
+          "label": "Парктроник задний"
+        },
+        {
+          "value": "13742",
+          "label": "Парктроник передний"
+        },
+        {
+          "value": "13743",
+          "label": "Система контроля слепых зон"
+        },
+        {
+          "value": "13744",
+          "label": "Камера заднего вида"
+        },
+        {
+          "value": "13745",
+          "label": "Круиз-контроль"
+        },
+        {
+          "value": "13746",
+          "label": "Бортовой компьютер"
+        }
+      ]
+    },
+    {
+      "label": "Противоугонная система",
+      "name": "params[1149][0][1150][]",
+      "type": "checkbox-group",
+      "required": false,
+      "options": [
+        {
+          "value": "13747",
+          "label": "Сигнализация"
+        },
+        {
+          "value": "13748",
+          "label": "Центральный замок"
+        },
+        {
+          "value": "13749",
+          "label": "Иммобилайзер"
+        },
+        {
+          "value": "13750",
+          "label": "Спутник"
+        }
+      ]
+    },
+    {
+      "label": "Подушки безопасности",
+      "name": "params[1151][0][1152][]",
+      "type": "checkbox-group",
+      "required": false,
+      "options": [
+        {
+          "value": "13751",
+          "label": "Фронтальные"
+        },
+        {
+          "value": "13752",
+          "label": "Коленные"
+        },
+        {
+          "value": "13753",
+          "label": "Шторки"
+        },
+        {
+          "value": "13754",
+          "label": "Боковые передние"
+        },
+        {
+          "value": "13755",
+          "label": "Боковые задние"
+        }
+      ]
+    },
+    {
+      "label": "Активная безопасность",
+      "name": "params[1153][0][1154][]",
+      "type": "checkbox-group",
+      "required": false,
+      "options": [
+        {
+          "value": "13756",
+          "label": "Антиблокировка тормозов"
+        },
+        {
+          "value": "13757",
+          "label": "Антипробуксовка"
+        },
+        {
+          "value": "13758",
+          "label": "Курсовая устойчивость"
+        },
+        {
+          "value": "13759",
+          "label": "Распред. тормозных усилий"
+        },
+        {
+          "value": "13760",
+          "label": "Экстренное торможение"
+        },
+        {
+          "value": "13761",
+          "label": "Блок. дифференциала"
+        },
+        {
+          "value": "13762",
+          "label": "Обнаружение пешеходов"
+        }
+      ]
+    },
+    {
+      "label": "Мультимедиа и навигация",
+      "name": "params[1155][0][1156][]",
+      "type": "checkbox-group",
+      "required": false,
+      "options": [
+        {
+          "value": "13763",
+          "label": "CD/DVD/Blu-ray"
+        },
+        {
+          "value": "13764",
+          "label": "MP3"
+        },
+        {
+          "value": "13765",
+          "label": "Радио"
+        },
+        {
+          "value": "13766",
+          "label": "TV"
+        },
+        {
+          "value": "13767",
+          "label": "Видео"
+        },
+        {
+          "value": "13768",
+          "label": "Управление на руле"
+        },
+        {
+          "value": "13769",
+          "label": "USB"
+        },
+        {
+          "value": "13770",
+          "label": "AUX"
+        },
+        {
+          "value": "13771",
+          "label": "Bluetooth"
+        },
+        {
+          "value": "13772",
+          "label": "GPS-навигатор"
+        }
+      ]
+    },
+    {
+      "label": "Аудиосистема",
+      "name": "params[1157][0][1158]",
+      "type": "select",
+      "required": false,
+      "options": [
+        {
+          "value": "13774",
+          "label": "2 колонки"
+        },
+        {
+          "value": "13775",
+          "label": "4 колонки"
+        },
+        {
+          "value": "13776",
+          "label": "6 колонок"
+        },
+        {
+          "value": "13777",
+          "label": "8+ колонок"
+        }
+      ]
+    },
+    {
+      "label": "Сабвуфер",
+      "name": "params[1157][0][1159][]",
+      "type": "boolean",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "Фары",
+      "name": "params[1160][0][1161]",
+      "type": "select",
+      "required": false,
+      "options": [
+        {
+          "value": "13780",
+          "label": "Галогенные"
+        },
+        {
+          "value": "13781",
+          "label": "Ксеноновые"
+        },
+        {
+          "value": "13782",
+          "label": "Светодиодные"
+        }
+      ]
+    },
+    {
+      "label": "Противотуманные",
+      "name": "params[1160][0][1162][]",
+      "type": "checkbox-group",
+      "required": false,
+      "options": [
+        {
+          "value": "13783",
+          "label": "Противотуманные"
+        },
+        {
+          "value": "13784",
+          "label": "Омыватели фар"
+        },
+        {
+          "value": "13785",
+          "label": "Адаптивное освещение"
+        }
+      ]
+    },
+    {
+      "label": "Шины и диски",
+      "name": "params[1163][0][1164]",
+      "type": "select",
+      "required": false,
+      "options": [
+        {
+          "value": "13786",
+          "label": "7\""
+        },
+        {
+          "value": "13787",
+          "label": "8\""
+        },
+        {
+          "value": "13788",
+          "label": "9\""
+        },
+        {
+          "value": "13789",
+          "label": "10\""
+        },
+        {
+          "value": "13790",
+          "label": "11\""
+        },
+        {
+          "value": "13791",
+          "label": "12\""
+        },
+        {
+          "value": "13792",
+          "label": "13\""
+        },
+        {
+          "value": "13793",
+          "label": "14\""
+        },
+        {
+          "value": "13794",
+          "label": "15\""
+        },
+        {
+          "value": "13795",
+          "label": "16\""
+        },
+        {
+          "value": "13796",
+          "label": "17\""
+        },
+        {
+          "value": "13797",
+          "label": "18\""
+        },
+        {
+          "value": "13798",
+          "label": "19\""
+        },
+        {
+          "value": "13799",
+          "label": "20\""
+        },
+        {
+          "value": "13800",
+          "label": "21\""
+        },
+        {
+          "value": "13801",
+          "label": "22\""
+        },
+        {
+          "value": "13802",
+          "label": "23\""
+        },
+        {
+          "value": "13803",
+          "label": "24\""
+        },
+        {
+          "value": "13804",
+          "label": "25\""
+        },
+        {
+          "value": "13805",
+          "label": "26\""
+        },
+        {
+          "value": "13806",
+          "label": "27\""
+        },
+        {
+          "value": "13807",
+          "label": "28\""
+        },
+        {
+          "value": "13808",
+          "label": "29\""
+        },
+        {
+          "value": "13809",
+          "label": "30\""
+        }
+      ]
+    },
+    {
+      "label": "Зимние шины в комплекте",
+      "name": "params[1163][0][1165][]",
+      "type": "boolean",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "Описание",
+      "name": "description",
+      "type": "textarea",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "Рассматриваю обмен",
+      "name": "params[154239]",
+      "type": "boolean",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "Цена",
+      "name": "price",
+      "type": "text",
+      "required": false,
+      "options": []
+    },
+    {
+      "label": "Телефон",
+      "name": "phone",
+      "type": "tel",
+      "required": false,
+      "placeholder": "8 ___ ___-__-__",
+      "options": []
+    },
+    {
+      "label": "Способ связи",
+      "name": "contactWays",
+      "type": "radio-group",
+      "required": false,
+      "options": [
+        {
+          "value": "any",
+          "label": "Звонки и сообщения"
+        },
+        {
+          "value": "phone",
+          "label": "Звонки"
+        },
+        {
+          "value": "messenger",
+          "label": "Сообщения"
+        }
+      ]
+    },
+    {
+      "label": "Где принимать звонки через Авито",
+      "name": "iacDevices[]",
+      "type": "select",
+      "required": false,
+      "options": [
+        {
+          "value": "eb0f661a6ea2e0f4",
+          "label": "Xiaomi 23124RA7EO"
+        }
+      ]
+    }
+  ]
+}

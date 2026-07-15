@@ -1,0 +1,1043 @@
+{
+  "url": "https://www.avito.ru/astrahan/avtomobili",
+  "extracted_at": "2026-07-11T17:27:14.645368+04:00",
+  "count": 54,
+  "filters": [
+    {
+      "param_id": "1283",
+      "label": "Тип автомобиля",
+      "type": "select",
+      "options": [
+        {
+          "value": "14756",
+          "label": "С пробегом"
+        },
+        {
+          "value": "14755",
+          "label": "Новые"
+        }
+      ]
+    },
+    {
+      "param_id": "167517",
+      "label": "Со скидками",
+      "type": "boolean",
+      "options": []
+    },
+    {
+      "param_id": "172120",
+      "label": "С подарками и акциями",
+      "type": "boolean",
+      "options": []
+    },
+    {
+      "param_id": "149586",
+      "label": "Селект",
+      "type": "boolean",
+      "options": []
+    },
+    {
+      "param_id": "110000",
+      "label": "Марка",
+      "type": "multiselect",
+      "options": [
+        {
+          "value": "329199",
+          "label": "Audi"
+        },
+        {
+          "value": "329202",
+          "label": "BMW"
+        },
+        {
+          "value": "329208",
+          "label": "Changan"
+        },
+        {
+          "value": "329210",
+          "label": "Chery"
+        },
+        {
+          "value": "329211",
+          "label": "Chevrolet"
+        },
+        {
+          "value": "329216",
+          "label": "Daewoo"
+        },
+        {
+          "value": "329230",
+          "label": "Ford"
+        },
+        {
+          "value": "329232",
+          "label": "Geely"
+        },
+        {
+          "value": "329239",
+          "label": "HAVAL"
+        },
+        {
+          "value": "329241",
+          "label": "Honda"
+        },
+        {
+          "value": "403153",
+          "label": "Hyundai"
+        },
+        {
+          "value": "329253",
+          "label": "Kia"
+        },
+        {
+          "value": "329260",
+          "label": "LIFAN"
+        },
+        {
+          "value": "329256",
+          "label": "Land Rover"
+        },
+        {
+          "value": "329259",
+          "label": "Lexus"
+        },
+        {
+          "value": "329267",
+          "label": "Mazda"
+        },
+        {
+          "value": "329268",
+          "label": "Mercedes-Benz"
+        },
+        {
+          "value": "329273",
+          "label": "Mitsubishi"
+        },
+        {
+          "value": "329277",
+          "label": "Nissan"
+        },
+        {
+          "value": "329279",
+          "label": "Opel"
+        },
+        {
+          "value": "329280",
+          "label": "Peugeot"
+        },
+        {
+          "value": "329286",
+          "label": "Renault"
+        },
+        {
+          "value": "329295",
+          "label": "Skoda"
+        },
+        {
+          "value": "329300",
+          "label": "Suzuki"
+        },
+        {
+          "value": "329306",
+          "label": "Toyota"
+        },
+        {
+          "value": "329308",
+          "label": "Volkswagen"
+        },
+        {
+          "value": "329315",
+          "label": "ВАЗ (LADA)"
+        },
+        {
+          "value": "329317",
+          "label": "ГАЗ"
+        }
+      ]
+    },
+    {
+      "param_id": "price",
+      "label": "Цена, ₽",
+      "type": "range",
+      "options": []
+    },
+    {
+      "param_id": "164669",
+      "label": "Год выпуска",
+      "type": "range",
+      "options": []
+    },
+    {
+      "param_id": "2687",
+      "label": "Пробег, км",
+      "type": "range",
+      "options": []
+    },
+    {
+      "param_id": "110007",
+      "label": "Привод",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "331252",
+          "label": "Задний"
+        },
+        {
+          "value": "331251",
+          "label": "Передний"
+        },
+        {
+          "value": "331253",
+          "label": "Полный"
+        }
+      ]
+    },
+    {
+      "param_id": "110006",
+      "label": "Тип двигателя",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "331247",
+          "label": "Бензин"
+        },
+        {
+          "value": "408671",
+          "label": "Газ"
+        },
+        {
+          "value": "331249",
+          "label": "Гибрид"
+        },
+        {
+          "value": "331248",
+          "label": "Дизель"
+        },
+        {
+          "value": "331250",
+          "label": "Электро"
+        }
+      ]
+    },
+    {
+      "param_id": "161208",
+      "label": "Турбина",
+      "type": "select",
+      "options": [
+        {
+          "value": "18628808",
+          "label": "Есть"
+        },
+        {
+          "value": "18628754",
+          "label": "Нет"
+        }
+      ]
+    },
+    {
+      "param_id": "162396",
+      "label": "Объём двигателя",
+      "type": "range",
+      "options": []
+    },
+    {
+      "param_id": "110011",
+      "label": "Мощность",
+      "type": "range",
+      "options": []
+    },
+    {
+      "param_id": "167053",
+      "label": "Auto campaign",
+      "type": "popup-select",
+      "options": []
+    },
+    {
+      "param_id": "129003",
+      "label": "Расход топлива на 100 км",
+      "type": "range",
+      "options": []
+    },
+    {
+      "param_id": "129000",
+      "label": "Разгон до 100 км/ч",
+      "type": "range",
+      "options": []
+    },
+    {
+      "param_id": "1167",
+      "label": "Владельцев по ПТС",
+      "type": "select",
+      "options": [
+        {
+          "value": "19983",
+          "label": "Один"
+        },
+        {
+          "value": "19984",
+          "label": "До двух"
+        },
+        {
+          "value": "3254931",
+          "label": "До трёх"
+        }
+      ]
+    },
+    {
+      "param_id": "110907",
+      "label": "Регистрация автомобиля в ГАИ",
+      "type": "select",
+      "options": [
+        {
+          "value": "478239",
+          "label": "Есть"
+        },
+        {
+          "value": "478240",
+          "label": "Нет"
+        }
+      ]
+    },
+    {
+      "param_id": "697",
+      "label": "Состояние",
+      "type": "select",
+      "options": [
+        {
+          "value": "8856",
+          "label": "Кроме битых"
+        },
+        {
+          "value": "8857",
+          "label": "Битые"
+        }
+      ]
+    },
+    {
+      "param_id": "147411",
+      "label": "Кузов",
+      "type": "tiles",
+      "options": [
+        {
+          "value": "3236337",
+          "label": "седан"
+        },
+        {
+          "value": "3236339",
+          "label": "внедорожник 5-дверный"
+        },
+        {
+          "value": "3236338",
+          "label": "внедорожник 3-дверный"
+        },
+        {
+          "value": "3236340",
+          "label": "универсал"
+        },
+        {
+          "value": "3236342",
+          "label": "хетчбек 5-дверный"
+        },
+        {
+          "value": "3236341",
+          "label": "хетчбек 3-дверный"
+        },
+        {
+          "value": "3236343",
+          "label": "купе"
+        },
+        {
+          "value": "3236344",
+          "label": "минивэн"
+        },
+        {
+          "value": "3236345",
+          "label": "микроавтобус"
+        },
+        {
+          "value": "3236346",
+          "label": "лифтбек"
+        },
+        {
+          "value": "3236347",
+          "label": "пикап"
+        },
+        {
+          "value": "3236348",
+          "label": "фургон"
+        },
+        {
+          "value": "3236349",
+          "label": "кабриолет"
+        }
+      ]
+    },
+    {
+      "param_id": "189877",
+      "label": "Количество мест",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "22046816",
+          "label": "2 места"
+        },
+        {
+          "value": "22046819",
+          "label": "4 места"
+        },
+        {
+          "value": "22046817",
+          "label": "5 мест"
+        },
+        {
+          "value": "22046818",
+          "label": "7 мест"
+        },
+        {
+          "value": "22046823",
+          "label": "8 мест"
+        }
+      ]
+    },
+    {
+      "param_id": "128996",
+      "label": "Объём багажника",
+      "type": "range",
+      "options": []
+    },
+    {
+      "param_id": "128992",
+      "label": "Клиренс",
+      "type": "range",
+      "options": []
+    },
+    {
+      "param_id": "696",
+      "label": "Руль",
+      "type": "select",
+      "options": [
+        {
+          "value": "8854",
+          "label": "Левый"
+        },
+        {
+          "value": "8855",
+          "label": "Правый"
+        }
+      ]
+    },
+    {
+      "param_id": "633",
+      "label": "Цвет",
+      "type": "popup-select",
+      "options": []
+    },
+    {
+      "param_id": "170678",
+      "label": "Продавцы",
+      "type": "select",
+      "options": [
+        {
+          "value": "3278408",
+          "label": "Дилеры"
+        },
+        {
+          "value": "3278409",
+          "label": "Частные"
+        }
+      ]
+    },
+    {
+      "param_id": "120467",
+      "label": "Собственники и надежные партнеры",
+      "type": "boolean",
+      "options": []
+    },
+    {
+      "param_id": "196498",
+      "label": "Рейтинг от ★ 4,7",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3370585",
+          "label": "Рейтинг от ★ 4,7"
+        }
+      ]
+    },
+    {
+      "param_id": "126108",
+      "label": "Только на Авито",
+      "type": "boolean",
+      "options": []
+    },
+    {
+      "param_id": "183682",
+      "label": "ОСАГО в подарок",
+      "type": "boolean",
+      "options": []
+    },
+    {
+      "param_id": "110003",
+      "label": "Тип кузова",
+      "type": "popup-select",
+      "options": []
+    },
+    {
+      "param_id": "110619",
+      "label": "Максимальная скидка",
+      "type": "popup-select",
+      "options": []
+    },
+    {
+      "param_id": "110971",
+      "label": "Статус наличия",
+      "type": "popup-select",
+      "options": []
+    },
+    {
+      "param_id": "156912",
+      "label": "Открытие в сегменте",
+      "type": "popup-select",
+      "options": []
+    },
+    {
+      "param_id": "130109",
+      "label": "Наличие",
+      "type": "select",
+      "options": [
+        {
+          "value": "3075828",
+          "label": "В наличии"
+        },
+        {
+          "value": "3075829",
+          "label": "Под заказ"
+        }
+      ]
+    },
+    {
+      "param_id": "149569",
+      "label": "Слова в описании",
+      "type": "text",
+      "options": []
+    },
+    {
+      "param_id": "",
+      "label": "Страна бренда",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "18567769",
+          "label": "Отечественные"
+        },
+        {
+          "value": "18567744,18567764,18567753,18567758,18567761,18567742,18567763,18567748",
+          "label": "Иномарки"
+        },
+        {
+          "value": "18567744",
+          "label": "Китай"
+        },
+        {
+          "value": "18567764",
+          "label": "Корея"
+        },
+        {
+          "value": "18567753",
+          "label": "Япония"
+        },
+        {
+          "value": "18567758",
+          "label": "Германия"
+        },
+        {
+          "value": "18567761",
+          "label": "Франция"
+        },
+        {
+          "value": "18567742",
+          "label": "Европа"
+        },
+        {
+          "value": "18567763",
+          "label": "Азия"
+        },
+        {
+          "value": "18567748",
+          "label": "Америка"
+        }
+      ]
+    },
+    {
+      "param_id": "",
+      "label": "Коробка передач",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "331254",
+          "label": "Механика"
+        },
+        {
+          "value": "331255,331257,331256",
+          "label": "Автоматическая"
+        },
+        {
+          "value": "331255",
+          "label": "Автомат"
+        },
+        {
+          "value": "331257",
+          "label": "Вариатор"
+        },
+        {
+          "value": "331256",
+          "label": "Робот"
+        }
+      ]
+    },
+    {
+      "param_id": "146146",
+      "label": "Активная безопасность",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234303",
+          "label": "Антиблокировка тормозов"
+        },
+        {
+          "value": "3234295",
+          "label": "Курсовая устойчивость"
+        },
+        {
+          "value": "3234304",
+          "label": "Антипробуксовка"
+        },
+        {
+          "value": "3234296",
+          "label": "Обнаружение пешеходов"
+        }
+      ]
+    },
+    {
+      "param_id": "146145",
+      "label": "Подушки безопасности",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234275",
+          "label": "Фронтальная для водителя"
+        },
+        {
+          "value": "3234277",
+          "label": "Коленные"
+        },
+        {
+          "value": "3234276",
+          "label": "Шторки"
+        },
+        {
+          "value": "3234280",
+          "label": "Боковые передние"
+        },
+        {
+          "value": "3234279",
+          "label": "Боковые задние"
+        }
+      ]
+    },
+    {
+      "param_id": "146136",
+      "label": "Рулевое управление",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234219",
+          "label": "Гидроусилитель"
+        },
+        {
+          "value": "3234220",
+          "label": "Электроусилитель"
+        },
+        {
+          "value": "3234221",
+          "label": "Электрогидроусилитель"
+        }
+      ]
+    },
+    {
+      "param_id": "146137",
+      "label": "Климат",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234217",
+          "label": "Кондиционер"
+        },
+        {
+          "value": "3234216",
+          "label": "Климат-контроль однозонный"
+        },
+        {
+          "value": "3234218",
+          "label": "Климат-контроль многозонный"
+        }
+      ]
+    },
+    {
+      "param_id": "146153",
+      "label": "Шины и диски",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234233",
+          "label": "Зимние шины в комплекте"
+        },
+        {
+          "value": "3234252",
+          "label": "13\""
+        },
+        {
+          "value": "3234245",
+          "label": "14\""
+        },
+        {
+          "value": "3234253",
+          "label": "15\""
+        },
+        {
+          "value": "3234246",
+          "label": "16\""
+        },
+        {
+          "value": "3234254",
+          "label": "17\""
+        },
+        {
+          "value": "3234257",
+          "label": "18\""
+        },
+        {
+          "value": "3234258",
+          "label": "19\""
+        },
+        {
+          "value": "3234248",
+          "label": "20\""
+        },
+        {
+          "value": "3234255",
+          "label": "21\""
+        },
+        {
+          "value": "3234249",
+          "label": "22\""
+        },
+        {
+          "value": "3234250",
+          "label": "23\""
+        }
+      ]
+    },
+    {
+      "param_id": "146144",
+      "label": "Противоугонная система",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234282",
+          "label": "Сигнализация"
+        },
+        {
+          "value": "3234283",
+          "label": "Центральный замок"
+        },
+        {
+          "value": "3234313",
+          "label": "Спутник"
+        }
+      ]
+    },
+    {
+      "param_id": "146143",
+      "label": "Помощь при вождении",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234286",
+          "label": "Парктроник задний"
+        },
+        {
+          "value": "3234264",
+          "label": "Парктроник передний"
+        },
+        {
+          "value": "3234266",
+          "label": "Камера заднего вида"
+        },
+        {
+          "value": "3234285",
+          "label": "Круиз-контроль"
+        },
+        {
+          "value": "3234261",
+          "label": "Автопарковщик"
+        },
+        {
+          "value": "3234262",
+          "label": "Датчик дождя"
+        },
+        {
+          "value": "3234263",
+          "label": "Датчик света"
+        },
+        {
+          "value": "3234265",
+          "label": "Контроль слепых зон"
+        }
+      ]
+    },
+    {
+      "param_id": "145632",
+      "label": "Салон",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3216303",
+          "label": "Кожа"
+        },
+        {
+          "value": "3216304",
+          "label": "Ткань"
+        },
+        {
+          "value": "3216305",
+          "label": "Велюр"
+        },
+        {
+          "value": "3216306",
+          "label": "Комбинированный"
+        },
+        {
+          "value": "3216308",
+          "label": "Люк"
+        },
+        {
+          "value": "3216307",
+          "label": "Кожаный руль"
+        }
+      ]
+    },
+    {
+      "param_id": "146139",
+      "label": "Обогрев",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234222",
+          "label": "Передних сидений"
+        },
+        {
+          "value": "3234225",
+          "label": "Задних сидений"
+        },
+        {
+          "value": "3234226",
+          "label": "Заднего стекла"
+        },
+        {
+          "value": "3234227",
+          "label": "Зеркал"
+        },
+        {
+          "value": "3234228",
+          "label": "Руля"
+        }
+      ]
+    },
+    {
+      "param_id": "146150",
+      "label": "Фары",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234309",
+          "label": "Галогенные"
+        },
+        {
+          "value": "3234281",
+          "label": "Ксеноновые"
+        },
+        {
+          "value": "3234311",
+          "label": "Светодиодные"
+        },
+        {
+          "value": "3234290",
+          "label": "Адаптивные"
+        },
+        {
+          "value": "3234267",
+          "label": "Противотуманные"
+        },
+        {
+          "value": "3234292",
+          "label": "Омыватели фар"
+        }
+      ]
+    },
+    {
+      "param_id": "146141",
+      "label": "Электропривод",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234234",
+          "label": "Передних сидений"
+        },
+        {
+          "value": "3234235",
+          "label": "Задних сидений"
+        },
+        {
+          "value": "3234237",
+          "label": "Зеркал"
+        },
+        {
+          "value": "3234236",
+          "label": "Рулевой колонки"
+        },
+        {
+          "value": "3234239",
+          "label": "Складывания зеркал"
+        }
+      ]
+    },
+    {
+      "param_id": "146147",
+      "label": "Мультимедиа и навигация",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234305",
+          "label": "CD-привод"
+        },
+        {
+          "value": "3234300",
+          "label": "MP3"
+        },
+        {
+          "value": "3234298",
+          "label": "USB"
+        },
+        {
+          "value": "3234306",
+          "label": "Bluetooth"
+        },
+        {
+          "value": "3234307",
+          "label": "Радио"
+        },
+        {
+          "value": "3234301",
+          "label": "TV"
+        },
+        {
+          "value": "3234302",
+          "label": "Экран"
+        },
+        {
+          "value": "3234310",
+          "label": "AUX"
+        },
+        {
+          "value": "3234278",
+          "label": "GPS-навигатор"
+        }
+      ]
+    },
+    {
+      "param_id": "146140",
+      "label": "Электростеклоподъемники",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234212",
+          "label": "Только передние"
+        },
+        {
+          "value": "3234238",
+          "label": "Передние и задние"
+        }
+      ]
+    },
+    {
+      "param_id": "146148",
+      "label": "Аудиосистема",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234299",
+          "label": "2 колонки"
+        },
+        {
+          "value": "3234289",
+          "label": "4 колонки"
+        },
+        {
+          "value": "3234268",
+          "label": "6 колонок"
+        },
+        {
+          "value": "3234297",
+          "label": "8 колонок и больше"
+        },
+        {
+          "value": "3234288",
+          "label": "Сабвуфер"
+        }
+      ]
+    },
+    {
+      "param_id": "153265",
+      "label": "Цвет салона",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3254568",
+          "label": "Светлый"
+        },
+        {
+          "value": "3254569",
+          "label": "Тёмный"
+        },
+        {
+          "value": "3254570",
+          "label": "Цветной"
+        }
+      ]
+    },
+    {
+      "param_id": "146142",
+      "label": "Память настроек",
+      "type": "checkbox-group",
+      "options": [
+        {
+          "value": "3234256",
+          "label": "Сиденья водителя"
+        },
+        {
+          "value": "3234284",
+          "label": "Зеркал"
+        },
+        {
+          "value": "3234259",
+          "label": "Задних сидений"
+        },
+        {
+          "value": "3234260",
+          "label": "Рулевой колонки"
+        }
+      ]
+    }
+  ]
+}
